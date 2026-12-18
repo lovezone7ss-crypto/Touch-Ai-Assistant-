@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "353579022988",
+    "project_id": "com-aistudio-touchai-kxm-5c40e",
+    "storage_bucket": "com-aistudio-touchai-kxm-5c40e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353579022988:android:c34e8e26827ceb0fd959a9",
+        "android_client_info": {
+          "package_name": "com.aistudio.touchai.kxmzqr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "353579022988-9m92fnlm2so0nurljrj47n2dvm1ushj9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.touchai.kxmzqr",
+            "certificate_hash": "e4d7771bb2595ae0b163af5220887edaeabfd973"
+          }
+        },
+        {
+          "client_id": "353579022988-n8jakkp1q6qthuoet0g7ne2qt44v60nb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVWXnnLPRFDrJTlGGlb1Idxqnfxwt8N6k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "353579022988-n8jakkp1q6qthuoet0g7ne2qt44v60nb.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
